@@ -68,15 +68,6 @@ python run.py
 
 Une connexion Internet est nécessaire pour les fonds de carte et les bibliothèques JavaScript externes.
 
-Si le dépôt est récupéré avec Git plutôt qu’avec le ZIP, installer Git LFS avant le clonage :
-
-~~~sh
-git lfs install
-git clone https://github.com/Kajan94/Oceanview.git
-cd Oceanview
-git lfs pull
-~~~
-
 ## Administration
 
 L’espace `/admin/dashboard` est accessible aux comptes ayant le rôle **Admin**. Il rassemble trois vues :
