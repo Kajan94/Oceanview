@@ -101,8 +101,6 @@ Le projet a traité les données Copernicus Marine en Python avant de les charge
 | `app/setup_database.py` | Vérification de l’archive, import de la base complète et création d’un administrateur local. |
 | `data/oceanview.zip` | Export complet des tables `variable`, `localisation` et `mesure`, conservé avec Git LFS. |
 
-[Projet dans le portfolio](https://kajan94.github.io/Portefolio/#oceanview)
-
 ## Travail en équipe
 
 Projet universitaire réalisé à cinq en **deuxième année de BUT Informatique** à l’IUT de Créteil-Vitry (UPEC). Nous avons partagé les tâches entre le travail sur les données et le développement de l’application. Les crédits de l’équipe figurent aussi dans la page **À propos**.
